@@ -1,0 +1,48 @@
+{
+ "about": "Mechanical grades of byline-faces surveys 1, 2 and 4 from run 1 (Inspiron, 2026-11-30 UTC), the graded run under ADDENDUM-EXEC-1.md. Surveys 1 and 2: grade_surveys12.py 0.5.1 rules (published 2026-11-19, before any data); test_results_run1.py re-runs that grader on the files in this folder and checks every verdict, k and n below. Survey 4: timeline.py grade() output, copied from timeline/timeline_grades.json. Survey 3 (atlas) produced no output (main step exit 132). Made with AI agents working for MV2 of Munim, Inc. CC BY 4.0.",
+ "graded_at": "2026-12-03",
+ "inputs": {
+  "survey1": "survey1/ (summary.json as written by job.py 0.2.0; calibration.json reconstructed from the job's own log line; negatives.json = summary.json negatives block). sites.jsonl and records.jsonl are private, so P4 uses the grader's fallback (status ok only) and P5's review part is pending.",
+  "survey2": "eras/ (calibration_cf.json, eras_summary.json, summary.json as written by eras.py 0.3.0). records.jsonl is private, so E6 uses the grader's fallback (all control images in summary.json; all 21 are staff-page avatars) and E8 is no_data.",
+  "survey4": "timeline/ (timeline_summary.json, timeline_grades.json, timeline_faces.jsonl, calibration_cf.json as written by timeline.py 0.5.0)"
+ },
+ "survey1": {
+  "P1":  {"verdict": "true",  "k": 143, "n": 150, "share": 0.9533, "needed": "held-out StyleGAN recall of Test A >= 0.90"},
+  "P1b": {"verdict": "true",  "k": 267, "n": 293, "share": 0.9113, "needed": "Test A flags >= 0.80 of real FFHQ photos"},
+  "P2":  {"verdict": "false", "n": 836, "test_a": {"k": 3, "share": 0.0036, "verdict": "true"}, "test_b": {"k": 180, "share": 0.2153, "verdict": "false"}, "needed": "LFW: Test A <= 0.10 and Test B <= 0.15"},
+  "P3":  {"verdict": "true",  "k": 0, "n": 60, "share": 0.0, "wilson95": [0.0, 0.0602], "needed": "< 0.50 of we-news.com staff-page avatars flagged by either test"},
+  "P4":  {"verdict": "true",  "k": 475, "n": 1074, "share": 0.4423, "wilson95": [0.4128, 0.4721], "basis": "summary.json (status ok only)", "needed": ">= 0.25 of reachable population sites yield a single-face headshot"},
+  "P5":  {"verdict": "pending_review", "test_a_unique": {"k": 11, "n": 1487, "share": 0.0074, "wilson95": [0.0041, 0.0132], "verdict": "true"}, "reviewed_sites": {"verdict": "pending_review"}, "needed": "Test A < 0.02 of unique headshots; after review < 0.01 of sites"},
+  "P6":  {"verdict": "false", "persona_single_face": 0, "note": "all four documented cases ended with 'Connection refused' from the Wayback Machine in this run"},
+  "P7":  {"verdict": "no_data", "k": 0, "n": 0},
+  "P8":  {"verdict": "no_data", "k": 0, "n": 0}
+ },
+ "survey2": {
+  "E1": {"verdict": "true", "max_abs_diff": 4.380884170529509e-05, "needed": "the five reference scores within 0.02 each"},
+  "E2": {"verdict": "partial", "sd15": "no_data (calibration set not reached: deadline)", "stylegan": {"k": 22, "n": 22, "share": 1.0, "verdict": "true"}},
+  "E3": {"verdict": "partial", "lfw": "no_data (not run)", "ffhq": {"k": 0, "n": 23, "share": 0.0, "verdict": "true"}, "imdbwiki": "no_data (deadline)"},
+  "E4": {"verdict": "no_data", "k": 0, "n": 0},
+  "E5": {"verdict": "no_data", "outcome": null, "note": "0 era-A and 0 era-B primary headshots: 3,039 of 3,103 Wayback requests failed"},
+  "E6": {"verdict": "false", "k": 0, "n": 21, "share": 0.0, "wilson95": [0.0, 0.1546], "basis": "summary.json, all control images", "needed": ">= 0.70 of we-news.com staff avatars flagged by Community Forensics at 0.5"},
+  "E7": {"verdict": "false", "k": 0, "n": 3, "cf_only": 0, "needed": ">= 0.50 of persona headshots flagged, and >= 1 CF-only"},
+  "E8": {"verdict": "no_data"},
+  "E9": {"verdict": "no_data", "k": 0, "n": 0}
+ },
+ "survey4": {
+  "T1": {"verdict": "true", "value": 3},
+  "T2": {"verdict": "false", "value": 1},
+  "T3": {"verdict": "no_data", "up": 1, "n": 1},
+  "T4": {"verdict": "no_data", "scored_headshots": 1},
+  "T5": {"verdict": "no_data", "n": 2},
+  "T6": {"verdict": "no_data", "n": 0},
+  "T7": {"verdict": "true", "scored_headshots": 2, "flagged": 0},
+  "T8": {"verdict": "no_data", "scored_headshots": 0}
+ },
+ "coverage": {
+  "survey1_population_status": {"ok": 1074, "deadline": 1015, "error": 183, "robots_forbidden": 127, "home_403": 53, "robots_disallow": 34, "other": 14},
+  "survey1_minutes": 155.8,
+  "survey2_wayback": {"requests": 3103, "errors": 3039, "429s": 0},
+  "survey4_wayback": {"requests": 222, "errors": 97, "429s": 0},
+  "survey3_atlas": "main step exit 132 about two minutes after the Community Forensics weights downloaded; no traceback; no output"
+ }
+}

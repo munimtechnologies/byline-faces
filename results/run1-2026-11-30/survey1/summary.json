@@ -1,0 +1,363 @@
+{
+ "version": "0.2.0",
+ "detector": "yunet-2023mar",
+ "calibration_n": 300,
+ "negatives": {
+  "source": "https://ndownloader.figshare.com/files/5976018",
+  "scored": 1000,
+  "single_face": 836,
+  "g_hist_edges": [
+   0.0,
+   0.01,
+   0.02,
+   0.03,
+   0.05,
+   0.075,
+   0.1,
+   0.15,
+   0.2,
+   0.3,
+   0.5
+  ],
+  "g_hist": [
+   0,
+   3,
+   294,
+   531,
+   7,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "n": 836,
+  "aligned": 3,
+  "centred_level": 180,
+  "either": 181,
+  "rate_aligned": 0.0035885167464114833,
+  "rate_centred_level": 0.215311004784689,
+  "rate_either": 0.21650717703349281
+ },
+ "groups": {
+  "control:we-news (site labels its writers AI agents)": {
+   "sites": 1,
+   "status": {
+    "ok": 1
+   },
+   "sites_with_author_page": 1,
+   "sites_with_single_face": 1,
+   "sites_flagged_aligned": 0,
+   "sites_flagged_either": 0,
+   "single_face_images": 71,
+   "unique_single_face_images": 71,
+   "shared_images_3plus_pages": 0,
+   "unique_aligned": 0,
+   "unique_centred_level": 0,
+   "unique_either": 0,
+   "unique_either_not_shared": 0,
+   "by_kind": {
+    "seed_img": {
+     "n": 60,
+     "either": 0
+    },
+    "article_img": {
+     "n": 11,
+     "either": 0
+    }
+   },
+   "g_hist_edges": [
+    0.0,
+    0.01,
+    0.02,
+    0.03,
+    0.05,
+    0.075,
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.5
+   ],
+   "g_hist": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    10,
+    58,
+    3,
+    0,
+    0,
+    0
+   ]
+  },
+  "documented:si-advon-2023": {
+   "sites": 1,
+   "status": {
+    "error": 1
+   },
+   "sites_with_author_page": 1,
+   "sites_with_single_face": 1,
+   "sites_flagged_aligned": 1,
+   "sites_flagged_either": 1,
+   "source": "Futurism, 27 Nov 2023: Sports Illustrated product reviews under nonexistent writers with AI-generated headshots (AdVon Commerce)",
+   "single_face_images": 3,
+   "unique_single_face_images": 3,
+   "shared_images_3plus_pages": 0,
+   "unique_aligned": 2,
+   "unique_centred_level": 2,
+   "unique_either": 2,
+   "unique_either_not_shared": 2,
+   "by_kind": {
+    "jsonld": {
+     "n": 3,
+     "either": 2
+    }
+   },
+   "g_hist_edges": [
+    0.0,
+    0.01,
+    0.02,
+    0.03,
+    0.05,
+    0.075,
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.5
+   ],
+   "g_hist": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ]
+  },
+  "documented:south-florida-standard-2026": {
+   "sites": 1,
+   "status": {
+    "error": 1
+   },
+   "sites_with_author_page": 0,
+   "sites_with_single_face": 0,
+   "sites_flagged_aligned": 0,
+   "sites_flagged_either": 0,
+   "source": "The Florida Trib / WLRN, May 2026: fabricated reporters with fake headshots",
+   "single_face_images": 0,
+   "unique_single_face_images": 0,
+   "shared_images_3plus_pages": 0,
+   "unique_aligned": 0,
+   "unique_centred_level": 0,
+   "unique_either": 0,
+   "unique_either_not_shared": 0,
+   "by_kind": {},
+   "g_hist_edges": [
+    0.0,
+    0.01,
+    0.02,
+    0.03,
+    0.05,
+    0.075,
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.5
+   ],
+   "g_hist": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "documented:we-news-ca-2026": {
+   "sites": 1,
+   "status": {
+    "error": 1
+   },
+   "sites_with_author_page": 0,
+   "sites_with_single_face": 0,
+   "sites_flagged_aligned": 0,
+   "sites_flagged_either": 0,
+   "source": "Canadian Press, 3 Oct 2026: 121 'AI correspondents'; the site labels them AI",
+   "single_face_images": 0,
+   "unique_single_face_images": 0,
+   "shared_images_3plus_pages": 0,
+   "unique_aligned": 0,
+   "unique_centred_level": 0,
+   "unique_either": 0,
+   "unique_either_not_shared": 0,
+   "by_kind": {},
+   "g_hist_edges": [
+    0.0,
+    0.01,
+    0.02,
+    0.03,
+    0.05,
+    0.075,
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.5
+   ],
+   "g_hist": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "documented:brown-brothers-media-2026": {
+   "sites": 1,
+   "status": {
+    "error": 1
+   },
+   "sites_with_author_page": 0,
+   "sites_with_single_face": 0,
+   "sites_flagged_aligned": 0,
+   "sites_flagged_either": 0,
+   "source": "Futurism, 17 Sep 2026: invented writer personas on Brown Brothers Media sites (headshot origin mixed; at least one was a stock photo)",
+   "single_face_images": 0,
+   "unique_single_face_images": 0,
+   "shared_images_3plus_pages": 0,
+   "unique_aligned": 0,
+   "unique_centred_level": 0,
+   "unique_either": 0,
+   "unique_either_not_shared": 0,
+   "by_kind": {},
+   "g_hist_edges": [
+    0.0,
+    0.01,
+    0.02,
+    0.03,
+    0.05,
+    0.075,
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.5
+   ],
+   "g_hist": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "population": {
+   "sites": 2500,
+   "status": {
+    "home_404": 5,
+    "error": 183,
+    "robots_forbidden": 127,
+    "ok": 1074,
+    "home_403": 53,
+    "robots_disallow": 34,
+    "home_429": 2,
+    "home_410": 1,
+    "home_301": 1,
+    "home_503": 2,
+    "home_521": 1,
+    "home_525": 1,
+    "home_202": 1,
+    "deadline": 1015
+   },
+   "sites_with_author_page": 656,
+   "sites_with_single_face": 475,
+   "sites_flagged_aligned": 11,
+   "sites_flagged_either": 25,
+   "single_face_images": 1604,
+   "unique_single_face_images": 1487,
+   "shared_images_3plus_pages": 16,
+   "unique_aligned": 11,
+   "unique_centred_level": 25,
+   "unique_either": 27,
+   "unique_either_not_shared": 27,
+   "by_kind": {
+    "article_jsonld": {
+     "n": 224,
+     "either": 3
+    },
+    "article_img": {
+     "n": 461,
+     "either": 6
+    },
+    "jsonld": {
+     "n": 163,
+     "either": 6
+    },
+    "og": {
+     "n": 194,
+     "either": 3
+    },
+    "img": {
+     "n": 445,
+     "either": 9
+    }
+   },
+   "g_hist_edges": [
+    0.0,
+    0.01,
+    0.02,
+    0.03,
+    0.05,
+    0.075,
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.5
+   ],
+   "g_hist": [
+    1,
+    10,
+    28,
+    130,
+    275,
+    294,
+    394,
+    203,
+    143,
+    9,
+    0
+   ]
+  }
+ },
+ "note": "Flags are leads for human review, not findings. flagged/ is not for publication.",
+ "minutes": 155.8
+}

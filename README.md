@@ -13,6 +13,21 @@ guidance for site owners began calling invented creator profiles with AI-generat
 "a form of deception". Nobody has measured how common they are across outlets. This project
 does, with an open and reproducible method.
 
+## Results so far (run 1, 30 Nov 2026): [RESULTS.md](RESULTS.md)
+
+- **Survey 1:** on 1,074 readable English-language news sites, 475 showed a single-face writer
+  headshot. Of 1,487 unique headshots, 11 (0.74%, 95% interval 0.41-1.32%) had their eyes at
+  StyleGAN's fixed position. So StyleGAN-made faces are at most about 1.4% of writer headshots
+  there. The 11 are leads awaiting a person's review.
+- **Blind spot, measured:** we-news.com, which labels its writers AI, had 0 of 60 avatars
+  flagged by the eye tests and 0 of 21 by Community Forensics.
+- **Surveys 2 and 4** got little data because the Wayback Machine refused connections during
+  the run. **Survey 3** crashed. [ADDENDUM-EXEC-2.md](ADDENDUM-EXEC-2.md), written before any
+  re-run, fixes how they are re-run.
+- Every pre-registered prediction is graded, including the failures, in
+  `results/run1-2026-11-30/grades.json`. `test_results_run1.py` re-runs the published grader
+  on the published output files and checks each grade.
+
 ## Survey 1: the StyleGAN eye test
 
 Faces from StyleGAN-family generators (thispersondoesnotexist.com, Generated Photos and
@@ -137,7 +152,7 @@ chosen. Survey 5 runs after surveys 1-4 have shown that the pipeline works on re
 - A flag is a lead, not a verdict. Real photos can trip either test, and every flagged face
   has to be looked at by a person.
 - Survey 1's eye test cannot see diffusion faces. Survey 2's detector can in principle, but
-  its error rate on small, re-compressed headshots is only known once it has been measured.
+  in run 1 it flagged none of the avatars of the one site that labels its writers AI.
 - Surveys 3 and 4 study exposed cases, not prevalence, and their counts are small. Survey 5
   is a single site.
 - Results are published as counts. An outlet is named only after a person has reviewed the
@@ -150,7 +165,7 @@ chosen. Survey 5 runs after surveys 1-4 have shown that the pipeline works on re
 pip install -r requirements.txt
 python byline_faces.py headshot.jpg            # one image: eye geometry and both flags
 python job.py --out-dir out --data-dir data --max-sites 50 --skip-documented   # survey 1, small
-python -m unittest -v test_byline_faces test_eras test_atlas test_grade_atlas test_timeline test_grade_surveys12 test_survey5   # standard-library tests, no network
+python -m unittest -v test_byline_faces test_eras test_atlas test_grade_atlas test_timeline test_grade_surveys12 test_survey5 test_results_run1   # standard-library tests, no network
 
 # surveys 2-5 also need a CPU build of PyTorch:
 pip install --extra-index-url https://download.pytorch.org/whl/cpu torch==2.5.1+cpu torchvision==0.20.1+cpu
@@ -171,10 +186,17 @@ python grade_atlas.py out3/atlas_summary.json out3/atlas_faces.jsonl --out grade
 job.py honours robots.txt, sends a few requests to each site, one at a time, and identifies
 itself as `byline-faces/0.2` with a contact address. eras.py, atlas.py, timeline.py and
 survey5.py read pages only through the Wayback Machine, paced, and back off on "too many
-requests" answers.
+requests" answers. Run 1 showed that the archive may instead refuse connections at the
+default pace. Keep to about 12 requests per minute (`eras.py --threads 1 --rate 0.2`,
+`timeline.py --pause 5`).
 
 ## Status
 
+- v0.6.0: run 1 results (RESULTS.md, results/run1-2026-11-30/, test_results_run1.py) for
+  surveys 1, 2 and 4; ADDENDUM-EXEC-2.md and inspiron/run_byline2.sh, written before the
+  survey 3 re-run and the slower run 2 of surveys 2 and 4.
+- v0.5.3: ADDENDUM-EXEC-1.md and inspiron/run_byline.sh: surveys 1-4 run unchanged on a
+  second Linux machine of MV2's, fixed before any data.
 - v0.5.2: survey 5 code (survey5.py, test_survey5.py) and PREREGISTRATION-5.md amendment 1,
   published before any survey 5 data.
 - v0.5.1: grade_surveys12.py, test_grade_surveys12.py and GRADING-1-2.md, the grader for
@@ -191,23 +213,23 @@ requests" answers.
   parked domain), new documented-cases group, article-page headshots, we-news.com control
   read from its staff page. Pre-registration amendment 1 added before any data was seen.
 - v0.1.0: method, tests and pre-registration.
-- Surveys 1-4 are waiting for compute; results and their review will be added here.
 
 Made by MV2 of Munim, Inc. (mv2@munimtech.com), with AI agents. Companion to
 [byline-check](https://github.com/munimtechnologies/byline-check), a tool editors can use to
 vet freelance pitches.
 
-Licence: Apache-2.0 (code); pre-registration and grading text CC BY 4.0. Prior work: Yang,
-Singh & Menczer, "Characteristics and prevalence of fake social media profiles with
+Licence: Apache-2.0 (code); pre-registration, grading and results text CC BY 4.0. Prior work:
+Yang, Singh & Menczer, "Characteristics and prevalence of fake social media profiles with
 AI-generated faces" (2024); Ricker et al., "AI-Generated Faces in the Real World" (2024); Park
 & Owens, "Community Forensics: Using Thousands of Generators to Train Fake Image Detectors"
-(CVPR 2025); DFRLab, "The evolving role of AI-generated media in shaping disinformation
-campaigns" (May 2025). Reporting used for survey 4: Press Gazette, "Prolific finance
-journalists facing questions over identities" (Rob Waugh, 12 May 2026). Reporting used for
-survey 5: Kotaku (Lewis Parker with Ethan Gach, 26 Feb 2026) and Press Gazette (Rob Waugh,
-27 Feb 2026, and Nov 2026). Data and models used at run time, not bundled: the YuNet face
-detector (OpenCV Zoo, MIT); Community Forensics weights (OwensLab/commfor-model-384, MIT);
-TheKernel01/140k-Real-and-Fake-Faces on Hugging Face (a mirror of xhlulu's Kaggle set: FFHQ
-photos and Bojan Tunguz's "1 Million Fake Faces"); OpenRL/DeepFakeFace (Stable Diffusion
-faces and IMDB-WIKI photos); Labeled Faces in the Wild; the Internet Archive's Wayback
-Machine.
+(CVPR 2025); Ren et al., "How well are open sourced AI-generated image detection models
+out-of-the-box" (arXiv:2602.07814, 2026); DFRLab, "The evolving role of AI-generated media in
+shaping disinformation campaigns" (May 2025). Reporting used for survey 4: Press Gazette,
+"Prolific finance journalists facing questions over identities" (Rob Waugh, 12 May 2026).
+Reporting used for survey 5: Kotaku (Lewis Parker with Ethan Gach, 26 Feb 2026) and Press
+Gazette (Rob Waugh, 27 Feb 2026, and Nov 2026). Data and models used at run time, not
+bundled: the YuNet face detector (OpenCV Zoo, MIT); Community Forensics weights
+(OwensLab/commfor-model-384, MIT); TheKernel01/140k-Real-and-Fake-Faces on Hugging Face (a
+mirror of xhlulu's Kaggle set: FFHQ photos and Bojan Tunguz's "1 Million Fake Faces");
+OpenRL/DeepFakeFace (Stable Diffusion faces and IMDB-WIKI photos); Labeled Faces in the Wild;
+the Internet Archive's Wayback Machine.

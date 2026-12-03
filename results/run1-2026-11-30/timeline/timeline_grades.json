@@ -1,0 +1,40 @@
+{
+ "version": "0.5.0",
+ "cf_repro_ok": true,
+ "grades": {
+  "T1": {
+   "verdict": "true",
+   "value": 3
+  },
+  "T2": {
+   "verdict": "false",
+   "value": 1
+  },
+  "T3": {
+   "verdict": "no_data",
+   "up": 1,
+   "n": 1
+  },
+  "T4": {
+   "verdict": "no_data",
+   "scored_headshots": 1
+  },
+  "T5": {
+   "verdict": "no_data",
+   "n": 2
+  },
+  "T6": {
+   "verdict": "no_data",
+   "n": 0
+  },
+  "T7": {
+   "verdict": "true",
+   "scored_headshots": 2,
+   "flagged": 0
+  },
+  "T8": {
+   "verdict": "no_data",
+   "scored_headshots": 0
+  }
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "version": "0.3.0",
+ "eras": {
+  "A": {
+   "anchor": "20200701000000",
+   "lo": "20190101000000",
+   "hi": "20211231235959",
+   "label": "2019-2021 (before public diffusion models)"
+  },
+  "B": {
+   "anchor": "20260801000000",
+   "lo": "20250701000000",
+   "hi": "20261231235959",
+   "label": "July 2025 to now"
+  }
+ },
+ "n_primary": {
+  "A": 0,
+  "B": 0,
+  "B_new": 0
+ },
+ "hosts_with_primary": {
+  "A": 0,
+  "B": 0,
+  "B_new": 0
+ },
+ "images_seen": {
+  "A": 0,
+  "B": 0
+ },
+ "shared_bytes_A_and_B": 0,
+ "t95_A": null,
+ "thresholds": {
+  "0.5": {
+   "threshold": 0.5,
+   "rule": "cf >= t",
+   "A": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "wilson95": null
+   },
+   "B": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "wilson95": null
+   },
+   "B_new": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "wilson95": null
+   },
+   "diff_Bnew_minus_A": null,
+   "boot95_outlets": null
+  }
+ },
+ "by_format": {},
+ "eye_test": {
+  "A": {
+   "n": 0,
+   "aligned": 0,
+   "centred_level": 0
+  },
+  "B": {
+   "n": 0,
+   "aligned": 0,
+   "centred_level": 0
+  },
+  "B_new": {
+   "n": 0,
+   "aligned": 0,
+   "centred_level": 0
+  }
+ },
+ "cf_hist_edges": [
+  0.0,
+  0.1,
+  0.2,
+  0.3,
+  0.4,
+  0.5,
+  0.6,
+  0.7,
+  0.8,
+  0.9,
+  0.99
+ ],
+ "cf_hist": {
+  "A": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "B": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "B_new": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "cf_repro_ok": true
+}

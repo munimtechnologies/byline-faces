@@ -1,0 +1,257 @@
+{
+ "version": "0.5.0",
+ "threshold_cf": 0.5,
+ "dhash_max_dist": 10,
+ "cf_repro_ok": true,
+ "personas": {
+  "nikolai-kuznetsov": {
+   "case": "press-gazette-finance-2026",
+   "faces_seen": 9,
+   "distinct_headshots": 1,
+   "headshots": [
+    {
+     "first_seen": "20161030084149",
+     "last_seen": "20260512223637",
+     "observations": 9,
+     "images": 1,
+     "hosts": [
+      "forbes.com",
+      "forbes.com:80"
+     ],
+     "cf_median": 0.0001,
+     "cf_flag": false,
+     "eye_flag": false,
+     "sha256": [
+      "51cfd9f3f6d9bcf258ae3e88f504f10569055db5a1060ca6a1c29e39533cfd02"
+     ],
+     "dhash": "68cec2abab83a604"
+    }
+   ],
+   "direction": null,
+   "pages": 11,
+   "pages_with_captures": 5,
+   "captures_read": 19,
+   "captures_with_face": 9,
+   "status": "ok"
+  },
+  "reuben-jackson": {
+   "case": "press-gazette-finance-2026",
+   "faces_seen": 3,
+   "distinct_headshots": 1,
+   "headshots": [
+    {
+     "first_seen": "20211022054335",
+     "last_seen": "20230127035324",
+     "observations": 3,
+     "images": 1,
+     "hosts": [
+      "news.bitcoin.com"
+     ],
+     "cf_median": 0.0001,
+     "cf_flag": false,
+     "eye_flag": false,
+     "sha256": [
+      "9a5d8a2f156a2dc4cbe497a61dcd09b73ab1f2f2b8f97e997d86ffbb1dec1a9c"
+     ],
+     "dhash": "17694f4458796d1f"
+    }
+   ],
+   "direction": null,
+   "pages": 7,
+   "pages_with_captures": 2,
+   "captures_read": 12,
+   "captures_with_face": 3,
+   "status": "ok"
+  },
+  "luis-aureliano": {
+   "case": "press-gazette-finance-2026",
+   "faces_seen": 0,
+   "distinct_headshots": 0,
+   "headshots": [],
+   "direction": null,
+   "pages": 5,
+   "pages_with_captures": 0,
+   "captures_read": 0,
+   "captures_with_face": 0,
+   "status": "ok"
+  },
+  "joe-liebkind": {
+   "case": "press-gazette-finance-2026",
+   "faces_seen": 15,
+   "distinct_headshots": 2,
+   "headshots": [
+    {
+     "first_seen": "20160714153203",
+     "last_seen": "20250911060628",
+     "observations": 11,
+     "images": 3,
+     "hosts": [
+      "blogs.timesofisrael.com",
+      "blogs.timesofisrael.com:80",
+      "digitalcontentnext.org"
+     ],
+     "cf_median": 0.0,
+     "cf_flag": false,
+     "eye_flag": true,
+     "sha256": [
+      "156f17bebda8db0be276213a2cea7f04d6b0931fcfefa411596fcdc4adc65be6",
+      "34a75efc0b9dc125ac9ef2d9de76b854f1c7334a513a6c79ad48a60c31b3d227",
+      "c0bd43b3cac9e07e7275de6534b6b1c539d0d021f6e28adbd187386f34d76eec"
+     ],
+     "dhash": "f3f9dd69697124ea"
+    },
+    {
+     "first_seen": "20190922125300",
+     "last_seen": "20211127214103",
+     "observations": 4,
+     "images": 2,
+     "hosts": [
+      "tech.eu"
+     ],
+     "cf_median": 0.0001,
+     "cf_flag": false,
+     "eye_flag": false,
+     "sha256": [
+      "3e7cdff3e9921dd59089eaa9f88a38de3978b04289d2c840ccfa3d68d96a82dc",
+      "c3c755016bc500983ff919761c11f41b1401af11db775980f4e07d427f9a7788"
+     ],
+     "dhash": "3b2d297111b46e3e"
+    }
+   ],
+   "direction": "up",
+   "pages": 5,
+   "pages_with_captures": 3,
+   "captures_read": 19,
+   "captures_with_face": 15,
+   "status": "ok"
+  },
+  "daniel-robson": {
+   "case": "daniel-robson-2026",
+   "faces_seen": 0,
+   "distinct_headshots": 0,
+   "headshots": [],
+   "direction": null,
+   "pages": 10,
+   "pages_with_captures": 1,
+   "captures_read": 1,
+   "captures_with_face": 0,
+   "status": "ok"
+  },
+  "alice-johnson": {
+   "case": "bogus-bylines-2026",
+   "faces_seen": 0,
+   "distinct_headshots": 0,
+   "headshots": [],
+   "direction": null,
+   "pages": 3,
+   "pages_with_captures": 0,
+   "captures_read": 0,
+   "captures_with_face": 0,
+   "status": "ok"
+  },
+  "michael-harrison": {
+   "case": "bogus-bylines-2026",
+   "faces_seen": 0,
+   "distinct_headshots": 0,
+   "headshots": [],
+   "direction": null,
+   "pages": 1,
+   "pages_with_captures": 0,
+   "captures_read": 0,
+   "captures_with_face": 0,
+   "status": "ok"
+  },
+  "jenny-williams": {
+   "case": "bogus-bylines-2026",
+   "faces_seen": 0,
+   "distinct_headshots": 0,
+   "headshots": [],
+   "direction": null,
+   "pages": 2,
+   "pages_with_captures": 1,
+   "captures_read": 1,
+   "captures_with_face": 0,
+   "status": "ok"
+  },
+  "ervin-b-hoskins": {
+   "case": "bogus-bylines-2026",
+   "faces_seen": 0,
+   "distinct_headshots": 0,
+   "headshots": [],
+   "direction": null,
+   "pages": 4,
+   "pages_with_captures": 0,
+   "captures_read": 0,
+   "captures_with_face": 0,
+   "status": "ok"
+  },
+  "noah-lamington": {
+   "case": "bogus-bylines-2026",
+   "faces_seen": 0,
+   "distinct_headshots": 0,
+   "headshots": [],
+   "direction": null,
+   "pages": 2,
+   "pages_with_captures": 2,
+   "captures_read": 3,
+   "captures_with_face": 0,
+   "status": "ok"
+  },
+  "ericka-feusier": {
+   "case": "bogus-bylines-2026",
+   "faces_seen": 0,
+   "distinct_headshots": 0,
+   "headshots": [],
+   "direction": null,
+   "pages": 3,
+   "pages_with_captures": 0,
+   "captures_read": 0,
+   "captures_with_face": 0,
+   "status": "ok"
+  },
+  "sophia-gonzalez": {
+   "case": "bogus-bylines-2026",
+   "faces_seen": 0,
+   "distinct_headshots": 0,
+   "headshots": [],
+   "direction": null,
+   "pages": 4,
+   "pages_with_captures": 0,
+   "captures_read": 0,
+   "captures_with_face": 0,
+   "status": "ok"
+  }
+ },
+ "control_pre2019": {
+  "rule": "distinct pictures whose page and image captures both precede 20181201",
+  "n": 2,
+  "cf_flagged": 0,
+  "rate": 0.0,
+  "wilson95": [
+   0.0,
+   0.6576
+  ],
+  "cf_scores": [
+   0.0,
+   0.0001
+  ]
+ },
+ "diffusion_era_flagged": {
+  "rule": "distinct pictures first seen on or after 20230101 that Community Forensics flags",
+  "n": 0,
+  "eye_flagged": 0,
+  "eye_share": null
+ },
+ "cases": {
+  "press-gazette-finance-2026": "Press Gazette (Rob Waugh), 12 May 2026, 'Prolific finance journalists facing questions over identities' (summarised by Futurism, 13 May 2026): four freelance finance and crypto 'journalists' with more than 1,000 articles in outlets such as Forbes, Investing.com, HuffPost, CoinTelegraph, VentureBeat and TheStreet; none of the outlets could show they were real. Kuznetsov's profile picture was rated 100% AI-generated by Identifai while early byline pictures appear to show a different person; Jackson's X picture was rated AI-generated while earlier images were not; Aureliano's Investing.com picture scanned 0% AI and resembles a real chef; Liebkind's picture appears to be a free-use Flickr photo. A firm named in the story denied operating the profiles, so these personas are suspected, not proven, fakes.",
+  "bogus-bylines-2026": "OpenAI threat report, Oct 2026, and Marc Owen Jones (Dysinfluence, 9 Oct 2026, 'Operation Bogus Bylines'): seven fabricated journalist personas of a pro-Iran operation used stolen and AI-generated profile images; outlets per persona as listed by Jones.",
+  "daniel-robson-2026": "CBC News, 30 Sep 2026, and Canadaland, 7 Oct 2026: Canadian outlets removed work by 'Daniel Robson'; the Ottawa Citizen's editor-in-chief said his headshot, 'based on online analysis tools, appeared to be AI generated'."
+ },
+ "detector": "yunet-2023mar+commfor-model-384",
+ "wayback": {
+  "requests": 222,
+  "429s": 0,
+  "errors": 97
+ },
+ "minutes": 22.8
+}

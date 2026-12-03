@@ -1,0 +1,472 @@
+{
+ "version": "0.3.0",
+ "detector": "yunet-2023mar+commfor-model-384",
+ "calibration_n": 300,
+ "negatives": {},
+ "groups": {
+  "documented-live": {
+   "sites": 3,
+   "status": {
+    "ok": 3
+   },
+   "sites_with_author_page": 0,
+   "sites_with_single_face": 0,
+   "sites_flagged_aligned": 0,
+   "sites_flagged_either": 0,
+   "single_face_images": 0,
+   "unique_single_face_images": 0,
+   "shared_images_3plus_pages": 0,
+   "unique_aligned": 0,
+   "unique_centred_level": 0,
+   "unique_either": 0,
+   "unique_either_not_shared": 0,
+   "by_kind": {},
+   "g_hist_edges": [
+    0.0,
+    0.01,
+    0.02,
+    0.03,
+    0.05,
+    0.075,
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.5
+   ],
+   "g_hist": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "control:we-news (site labels its writers AI agents)": {
+   "sites": 1,
+   "status": {
+    "deadline": 1
+   },
+   "sites_with_author_page": 1,
+   "sites_with_single_face": 1,
+   "sites_flagged_aligned": 0,
+   "sites_flagged_either": 0,
+   "single_face_images": 21,
+   "unique_single_face_images": 21,
+   "shared_images_3plus_pages": 0,
+   "unique_aligned": 0,
+   "unique_centred_level": 0,
+   "unique_either": 0,
+   "unique_either_not_shared": 0,
+   "by_kind": {
+    "seed_img": {
+     "n": 21,
+     "either": 0
+    }
+   },
+   "g_hist_edges": [
+    0.0,
+    0.01,
+    0.02,
+    0.03,
+    0.05,
+    0.075,
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.5
+   ],
+   "g_hist": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    17,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "documented:si-advon-2023": {
+   "sites": 1,
+   "status": {
+    "ok": 1
+   },
+   "sites_with_author_page": 1,
+   "sites_with_single_face": 1,
+   "sites_flagged_aligned": 1,
+   "sites_flagged_either": 1,
+   "source": "Futurism, 27 Nov 2023: Sports Illustrated product reviews under nonexistent writers with AI-generated headshots (AdVon Commerce)",
+   "single_face_images": 16,
+   "unique_single_face_images": 16,
+   "shared_images_3plus_pages": 0,
+   "unique_aligned": 13,
+   "unique_centred_level": 13,
+   "unique_either": 13,
+   "unique_either_not_shared": 13,
+   "by_kind": {
+    "jsonld": {
+     "n": 13,
+     "either": 10
+    },
+    "img": {
+     "n": 3,
+     "either": 3
+    }
+   },
+   "g_hist_edges": [
+    0.0,
+    0.01,
+    0.02,
+    0.03,
+    0.05,
+    0.075,
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.5
+   ],
+   "g_hist": [
+    13,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    0,
+    0
+   ]
+  },
+  "documented:south-florida-standard-2026": {
+   "sites": 1,
+   "status": {
+    "ok": 1
+   },
+   "sites_with_author_page": 1,
+   "sites_with_single_face": 1,
+   "sites_flagged_aligned": 0,
+   "sites_flagged_either": 0,
+   "source": "The Florida Trib / WLRN, May 2026: fabricated reporters with fake headshots",
+   "single_face_images": 5,
+   "unique_single_face_images": 5,
+   "shared_images_3plus_pages": 0,
+   "unique_aligned": 0,
+   "unique_centred_level": 0,
+   "unique_either": 0,
+   "unique_either_not_shared": 0,
+   "by_kind": {
+    "jsonld": {
+     "n": 5,
+     "either": 0
+    }
+   },
+   "g_hist_edges": [
+    0.0,
+    0.01,
+    0.02,
+    0.03,
+    0.05,
+    0.075,
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.5
+   ],
+   "g_hist": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "persona_unique_single_face": 1,
+   "persona_either": 0
+  },
+  "documented:we-news-ca-2026": {
+   "sites": 1,
+   "status": {
+    "error": 1
+   },
+   "sites_with_author_page": 1,
+   "sites_with_single_face": 1,
+   "sites_flagged_aligned": 0,
+   "sites_flagged_either": 0,
+   "source": "Canadian Press, 3 Oct 2026: 121 'AI correspondents'; the site labels them AI",
+   "single_face_images": 2,
+   "unique_single_face_images": 2,
+   "shared_images_3plus_pages": 0,
+   "unique_aligned": 0,
+   "unique_centred_level": 0,
+   "unique_either": 0,
+   "unique_either_not_shared": 0,
+   "by_kind": {
+    "img": {
+     "n": 2,
+     "either": 0
+    }
+   },
+   "g_hist_edges": [
+    0.0,
+    0.01,
+    0.02,
+    0.03,
+    0.05,
+    0.075,
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.5
+   ],
+   "g_hist": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "persona_unique_single_face": 2,
+   "persona_either": 0
+  },
+  "documented:brown-brothers-media-2026": {
+   "sites": 1,
+   "status": {
+    "error": 1
+   },
+   "sites_with_author_page": 0,
+   "sites_with_single_face": 0,
+   "sites_flagged_aligned": 0,
+   "sites_flagged_either": 0,
+   "source": "Futurism, 17 Sep 2026: invented writer personas on Brown Brothers Media sites (headshot origin mixed; at least one was a stock photo)",
+   "single_face_images": 0,
+   "unique_single_face_images": 0,
+   "shared_images_3plus_pages": 0,
+   "unique_aligned": 0,
+   "unique_centred_level": 0,
+   "unique_either": 0,
+   "unique_either_not_shared": 0,
+   "by_kind": {},
+   "g_hist_edges": [
+    0.0,
+    0.01,
+    0.02,
+    0.03,
+    0.05,
+    0.075,
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.5
+   ],
+   "g_hist": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "documented:ventures-media-elle-be-2025": {
+   "sites": 1,
+   "status": {
+    "error": 1
+   },
+   "sites_with_author_page": 0,
+   "sites_with_single_face": 0,
+   "sites_flagged_aligned": 0,
+   "sites_flagged_either": 0,
+   "source": "VRT NWS, 26 Jun 2025: Elle Belgium's invented writers; 'Sophie Vermeulen' (earlier 'Justine') has a photo found in This Person Does Not Exist's database, 'Marta Peeters' a photo Sightengine rated 99% AI",
+   "single_face_images": 0,
+   "unique_single_face_images": 0,
+   "shared_images_3plus_pages": 0,
+   "unique_aligned": 0,
+   "unique_centred_level": 0,
+   "unique_either": 0,
+   "unique_either_not_shared": 0,
+   "by_kind": {},
+   "g_hist_edges": [
+    0.0,
+    0.01,
+    0.02,
+    0.03,
+    0.05,
+    0.075,
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.5
+   ],
+   "g_hist": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "documented:watermark-b2b-2026": {
+   "sites": 1,
+   "status": {
+    "error": 1
+   },
+   "sites_with_author_page": 0,
+   "sites_with_single_face": 0,
+   "sites_flagged_aligned": 0,
+   "sites_flagged_either": 0,
+   "source": "Press Gazette, 17 Nov 2026: Watermark Publishing Group's B2B sites, whose reporters' tiny headshots scan as AI-generated (Made By Humans detector)",
+   "single_face_images": 0,
+   "unique_single_face_images": 0,
+   "shared_images_3plus_pages": 0,
+   "unique_aligned": 0,
+   "unique_centred_level": 0,
+   "unique_either": 0,
+   "unique_either_not_shared": 0,
+   "by_kind": {},
+   "g_hist_edges": [
+    0.0,
+    0.01,
+    0.02,
+    0.03,
+    0.05,
+    0.075,
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.5
+   ],
+   "g_hist": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "note": "Flags are leads for human review, not findings. flagged/ is not for publication.",
+ "cf_repro_ok": true,
+ "cf_groups": {
+  "control:we-news (site labels its writers AI agents)": {
+   "n": 21,
+   "cf_scored": 21,
+   "cf_0.5": 0,
+   "eye_either": 0,
+   "cf_only": 0,
+   "eye_only": 0,
+   "both": 0,
+   "persona_n": 0,
+   "persona_cf_0.5": 0,
+   "persona_cf_only": 0
+  },
+  "documented:si-advon-2023": {
+   "n": 16,
+   "cf_scored": 16,
+   "cf_0.5": 6,
+   "eye_either": 13,
+   "cf_only": 0,
+   "eye_only": 7,
+   "both": 6,
+   "persona_n": 0,
+   "persona_cf_0.5": 0,
+   "persona_cf_only": 0
+  },
+  "documented:south-florida-standard-2026": {
+   "n": 5,
+   "cf_scored": 5,
+   "cf_0.5": 2,
+   "eye_either": 0,
+   "cf_only": 2,
+   "eye_only": 0,
+   "both": 0,
+   "persona_n": 1,
+   "persona_cf_0.5": 0,
+   "persona_cf_only": 0
+  },
+  "documented:we-news-ca-2026": {
+   "n": 2,
+   "cf_scored": 2,
+   "cf_0.5": 0,
+   "eye_either": 0,
+   "cf_only": 0,
+   "eye_only": 0,
+   "both": 0,
+   "persona_n": 2,
+   "persona_cf_0.5": 0,
+   "persona_cf_only": 0
+  }
+ },
+ "era_sites": {
+  "A": {
+   "site_eras": 1500,
+   "status": {
+    "no_capture_in_window": 1478,
+    "ok": 22
+   },
+   "with_author_page": 0,
+   "with_single_face": 0
+  },
+  "B": {
+   "site_eras": 1500,
+   "status": {
+    "no_capture_in_window": 1473,
+    "ok": 27
+   },
+   "with_author_page": 0,
+   "with_single_face": 0
+  }
+ },
+ "wayback": {
+  "requests": 3103,
+  "429s": 0,
+  "errors": 3039
+ },
+ "minutes": 94.7
+}
