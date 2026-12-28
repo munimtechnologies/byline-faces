@@ -1,0 +1,42 @@
+{
+ "note": "Run 2 (6-7 Dec 2026) and blind review 1 (15 Dec 2026), graded with the graders published before any data: grade_atlas.py 0.4.1 (survey 3), grade_surveys12.py 0.5.1 (survey 2), timeline.py grade() (survey 4, copied as the job wrote it), review_blind.py 0.6.1 (review 1). Graded by hand on 2026-12-28 by AI agents working for MV2 of Munim, Inc.; test_results_run2.py re-runs the graders on the published files and checks every verdict below. CC BY 4.0.",
+ "atlas": {
+  "A1": {"verdict": "true"},
+  "A2": {"verdict": "false", "cases_with_persona_faces": 3},
+  "A3": {"verdict": "false", "n": 1, "k": 0},
+  "A4": {"verdict": "false", "diff_pooled": 0.0, "diff_case_mean": 0.0},
+  "A5": {"verdict": "true", "n": 6, "k": 2},
+  "A6": {"verdict": "no_data"},
+  "A7": {"verdict": "no_data"},
+  "A8": {"verdict": "no_data"},
+  "A9": {"verdict": "false", "n": 7, "k": 3},
+  "A10": {"verdict": "no_data"},
+  "A11": {"verdict": "no_data"}
+ },
+ "survey2": {
+  "E1": {"verdict": "true"},
+  "E2": {"verdict": "partial", "stylegan": "125/125", "sd15": "not reached (deadline)"},
+  "E3": {"verdict": "partial", "ffhq": "0/125", "lfw": "not run", "imdbwiki": "not reached (deadline)"},
+  "E4": {"verdict": "true", "k": 0, "n": 215},
+  "E5": {"verdict": "false", "outcome": "null", "diff_t95": 0.0646, "boot95_t95": [-0.0664, 0.2794]},
+  "E6": {"verdict": "false", "k": 0, "n": 69},
+  "E7": {"verdict": "no_data"},
+  "E8": {"verdict": "no_data"},
+  "E9": {"verdict": "no_data"}
+ },
+ "survey4": {
+  "T1": {"verdict": "true", "value": 4},
+  "T2": {"verdict": "true", "value": 3},
+  "T3": {"verdict": "false", "up": 1, "n": 3, "p_one_sided": 0.875},
+  "T4": {"verdict": "false", "first_cf": 0.0001, "last_cf": 0.0},
+  "T5": {"verdict": "no_data", "n": 4},
+  "T6": {"verdict": "true", "n": 1, "eye_share": 0.0},
+  "T7": {"verdict": "true", "scored_headshots": 2, "flagged": 0},
+  "T8": {"verdict": "true", "scored_headshots": 1, "flagged": 0}
+ },
+ "review1": {
+  "gate": "24/24 controls right (needed 18): passed",
+  "R1": "false", "R2": "true", "R3": "true",
+  "P5": "true (Test A 11/1,487; agent-reviewed sites judged StyleGAN 0/475, 95% interval 0-0.8%)"
+ }
+}

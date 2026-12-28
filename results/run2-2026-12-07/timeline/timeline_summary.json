@@ -1,0 +1,516 @@
+{
+ "version": "0.5.0",
+ "threshold_cf": 0.5,
+ "dhash_max_dist": 10,
+ "cf_repro_ok": true,
+ "personas": {
+  "nikolai-kuznetsov": {
+   "case": "press-gazette-finance-2026",
+   "faces_seen": 38,
+   "distinct_headshots": 9,
+   "headshots": [
+    {
+     "first_seen": "20161030084149",
+     "last_seen": "20260512223637",
+     "observations": 15,
+     "images": 2,
+     "hosts": [
+      "forbes.com",
+      "forbes.com:80",
+      "thenextweb.com"
+     ],
+     "cf_median": 0.0001,
+     "cf_flag": false,
+     "eye_flag": false,
+     "sha256": [
+      "1036db64e7099f3a8237e90041e3dff4dba8a27583059d65b68cbf1a87364cf9",
+      "51cfd9f3f6d9bcf258ae3e88f504f10569055db5a1060ca6a1c29e39533cfd02"
+     ],
+     "dhash": "68cec2abab83a604"
+    },
+    {
+     "first_seen": "20170902132513",
+     "last_seen": "20250211225254",
+     "observations": 7,
+     "images": 3,
+     "hosts": [
+      "entrepreneur.com",
+      "financemagnates.com"
+     ],
+     "cf_median": 0.0336,
+     "cf_flag": false,
+     "eye_flag": false,
+     "sha256": [
+      "0a341d2d7c7acd15865caff624a0dfcb6d5c4f95cbaea4137bdd47ce7d518575",
+      "8150e25985bb6b1a2403b45a99f0dd05b0a4489d878c293effddcd152cf1ef81",
+      "f3c3cebc22b6414875fac98c7dd94101a26371e728545c11acfc0d1e577989b0"
+     ],
+     "dhash": "0707a71f1b1f9f7d"
+    },
+    {
+     "first_seen": "20190820102832",
+     "last_seen": "20211128094027",
+     "observations": 3,
+     "images": 1,
+     "hosts": [
+      "huffpost.com"
+     ],
+     "cf_median": 0.0,
+     "cf_flag": false,
+     "eye_flag": false,
+     "sha256": [
+      "6cc0cd999d6584e037dbb9d52ef349c43183f464c963efbb6142b99b9fedf0bc"
+     ],
+     "dhash": "cfcfdf1d1959dcd9"
+    },
+    {
+     "first_seen": "20191118163653",
+     "last_seen": "20231206190025",
+     "observations": 7,
+     "images": 2,
+     "hosts": [
+      "cointelegraph.com"
+     ],
+     "cf_median": 0.0007,
+     "cf_flag": false,
+     "eye_flag": false,
+     "sha256": [
+      "9d3520f362027cc6325f0d3a748c981b29f247dd8b83f5e3d613a87d96cf1197",
+      "ac7103894d122566f3cfdc0bf85c398e67a3f13fb6db25607f40d7c3a3a409e5"
+     ],
+     "dhash": "322b890d4d673344"
+    },
+    {
+     "first_seen": "20230927230712",
+     "last_seen": "20230927230712",
+     "observations": 1,
+     "images": 1,
+     "hosts": [
+      "entrepreneur.com"
+     ],
+     "cf_median": 0.0012,
+     "cf_flag": false,
+     "eye_flag": false,
+     "sha256": [
+      "f39bbe16850893d5319436131f8557379eff56942d5e3bb56d85a5ed23723fc0"
+     ],
+     "dhash": "0c1c1c1c1c1e1d8c"
+    },
+    {
+     "first_seen": "20240528163404",
+     "last_seen": "20251112042034",
+     "observations": 2,
+     "images": 1,
+     "hosts": [
+      "nasdaq.com"
+     ],
+     "cf_median": 1.0,
+     "cf_flag": true,
+     "eye_flag": false,
+     "sha256": [
+      "476217a0a3bf044c1d726f803c7b4c66d74a2f606df0dfa55db71f322869d5ae"
+     ],
+     "dhash": "f8cc9eec6c70787c"
+    },
+    {
+     "first_seen": "20251011080335",
+     "last_seen": "20251011080335",
+     "observations": 1,
+     "images": 1,
+     "hosts": [
+      "entrepreneur.com"
+     ],
+     "cf_median": 0.0,
+     "cf_flag": false,
+     "eye_flag": false,
+     "sha256": [
+      "f272435540356187e7289af80a62744886d64260df8e55e554ecd02e16acb54c"
+     ],
+     "dhash": "000407133b194998"
+    },
+    {
+     "first_seen": "20260512220626",
+     "last_seen": "20260512220626",
+     "observations": 1,
+     "images": 1,
+     "hosts": [
+      "huffpost.com"
+     ],
+     "cf_median": 0.0001,
+     "cf_flag": false,
+     "eye_flag": false,
+     "sha256": [
+      "6d113f7e5914a447f6b7c4fe47b2fb92f11e123f93153c3e3022d2bc9800770a"
+     ],
+     "dhash": "232a2a16939bb9a9"
+    },
+    {
+     "first_seen": "20260809020621",
+     "last_seen": "20260809020621",
+     "observations": 1,
+     "images": 1,
+     "hosts": [
+      "entrepreneur.com"
+     ],
+     "cf_median": 0.0,
+     "cf_flag": false,
+     "eye_flag": false,
+     "sha256": [
+      "4c87050475a3a52e2b639f107d8529a6dbd7f1c97d85204ff136d1eaf932ea60"
+     ],
+     "dhash": "e5c6e7e1e130b7b3"
+    }
+   ],
+   "direction": "down",
+   "pages": 11,
+   "pages_with_captures": 11,
+   "captures_read": 78,
+   "captures_with_face": 38,
+   "status": "ok"
+  },
+  "reuben-jackson": {
+   "case": "press-gazette-finance-2026",
+   "faces_seen": 11,
+   "distinct_headshots": 2,
+   "headshots": [
+    {
+     "first_seen": "20200922132111",
+     "last_seen": "20200922132111",
+     "observations": 1,
+     "images": 1,
+     "hosts": [
+      "hackernoon.com"
+     ],
+     "cf_median": 0.0809,
+     "cf_flag": false,
+     "eye_flag": false,
+     "sha256": [
+      "1697b30d1c94db8d0253efccf7664b2f3ea7befe4b619e83929603c4fa725fdb"
+     ],
+     "dhash": "1f8d1f1707178fce"
+    },
+    {
+     "first_seen": "20210131200547",
+     "last_seen": "20240713053500",
+     "observations": 10,
+     "images": 4,
+     "hosts": [
+      "hackernoon.com",
+      "news.bitcoin.com",
+      "readwrite.com"
+     ],
+     "cf_median": 0.0001,
+     "cf_flag": false,
+     "eye_flag": false,
+     "sha256": [
+      "06a1a902de2d849443dbdec366695caa72adb91cb66a200854c0a75eb1795e77",
+      "2533655144a28e2a3f10731e47e1e61e2cb94599be212f5cea0a5464c6f9d908",
+      "9a5d8a2f156a2dc4cbe497a61dcd09b73ab1f2f2b8f97e997d86ffbb1dec1a9c",
+      "ba5b408d0a978d33b1d27d1c50116e3113e331aec36e76ae0db4699e6eb616b5"
+     ],
+     "dhash": "17694f4458796d1f"
+    }
+   ],
+   "direction": "down",
+   "pages": 7,
+   "pages_with_captures": 6,
+   "captures_read": 52,
+   "captures_with_face": 11,
+   "status": "ok"
+  },
+  "luis-aureliano": {
+   "case": "press-gazette-finance-2026",
+   "faces_seen": 6,
+   "distinct_headshots": 1,
+   "headshots": [
+    {
+     "first_seen": "20170721042204",
+     "last_seen": "20260512231628",
+     "observations": 6,
+     "images": 2,
+     "hosts": [
+      "benzinga.com"
+     ],
+     "cf_median": 0.0,
+     "cf_flag": false,
+     "eye_flag": false,
+     "sha256": [
+      "da5816cdf49d9be88574ae4bc1083cc989072fd9bf16a355b8e07beaab324e61",
+      "e2eacf93120f2901538a1e90247d3e7236c1121bc7ebcfd39200cb48fd6edfe3"
+     ],
+     "dhash": "78f85c7cd45c7859"
+    }
+   ],
+   "direction": null,
+   "pages": 5,
+   "pages_with_captures": 5,
+   "captures_read": 33,
+   "captures_with_face": 6,
+   "status": "ok"
+  },
+  "joe-liebkind": {
+   "case": "press-gazette-finance-2026",
+   "faces_seen": 15,
+   "distinct_headshots": 2,
+   "headshots": [
+    {
+     "first_seen": "20160714153203",
+     "last_seen": "20250911060628",
+     "observations": 11,
+     "images": 3,
+     "hosts": [
+      "blogs.timesofisrael.com",
+      "blogs.timesofisrael.com:80",
+      "digitalcontentnext.org"
+     ],
+     "cf_median": 0.0,
+     "cf_flag": false,
+     "eye_flag": true,
+     "sha256": [
+      "156f17bebda8db0be276213a2cea7f04d6b0931fcfefa411596fcdc4adc65be6",
+      "34a75efc0b9dc125ac9ef2d9de76b854f1c7334a513a6c79ad48a60c31b3d227",
+      "c0bd43b3cac9e07e7275de6534b6b1c539d0d021f6e28adbd187386f34d76eec"
+     ],
+     "dhash": "f3f9dd69697124ea"
+    },
+    {
+     "first_seen": "20190922125300",
+     "last_seen": "20211127214103",
+     "observations": 4,
+     "images": 1,
+     "hosts": [
+      "tech.eu"
+     ],
+     "cf_median": 0.0,
+     "cf_flag": false,
+     "eye_flag": false,
+     "sha256": [
+      "51cb8b2de964886d05c31308418a2e79c494c275dc3b6e03b51eced044cd2bb1"
+     ],
+     "dhash": "3b2d297111b46e3e"
+    }
+   ],
+   "direction": "equal",
+   "pages": 5,
+   "pages_with_captures": 3,
+   "captures_read": 19,
+   "captures_with_face": 15,
+   "status": "ok"
+  },
+  "daniel-robson": {
+   "case": "daniel-robson-2026",
+   "faces_seen": 6,
+   "distinct_headshots": 3,
+   "headshots": [
+    {
+     "first_seen": "20250822090247",
+     "last_seen": "20250822090247",
+     "observations": 1,
+     "images": 1,
+     "hosts": [
+      "thehub.ca"
+     ],
+     "cf_median": 0.0,
+     "cf_flag": false,
+     "eye_flag": false,
+     "sha256": [
+      "50d3bae263a08a8b688a87e3e7691d4866b4d0379f1871e1d3c9b01b6b2ec802"
+     ],
+     "dhash": "b838eb0c98e96b63"
+    },
+    {
+     "first_seen": "20250910052615",
+     "last_seen": "20250910052615",
+     "observations": 1,
+     "images": 1,
+     "hosts": [
+      "thehub.ca"
+     ],
+     "cf_median": 0.0,
+     "cf_flag": false,
+     "eye_flag": false,
+     "sha256": [
+      "d7cc9baa23420c025c2e824d903ec495bcf9fccfcf88b95c7d51e12a269d5191"
+     ],
+     "dhash": "27e7a7a7c7e7c767"
+    },
+    {
+     "first_seen": "20251022222809",
+     "last_seen": "20260711054508",
+     "observations": 4,
+     "images": 1,
+     "hosts": [
+      "policyoptions.irpp.org"
+     ],
+     "cf_median": 0.1038,
+     "cf_flag": false,
+     "eye_flag": true,
+     "sha256": [
+      "8a750a3372a9edb1a6371cacec19432569416f2d1263f40ded389221d6565876"
+     ],
+     "dhash": "74d2c6eaea62646b"
+    }
+   ],
+   "direction": "up",
+   "pages": 10,
+   "pages_with_captures": 5,
+   "captures_read": 21,
+   "captures_with_face": 6,
+   "status": "ok"
+  },
+  "alice-johnson": {
+   "case": "bogus-bylines-2026",
+   "faces_seen": 6,
+   "distinct_headshots": 1,
+   "headshots": [
+    {
+     "first_seen": "20260115092523",
+     "last_seen": "20260718144155",
+     "observations": 6,
+     "images": 2,
+     "hosts": [
+      "fairobserver.com",
+      "libertarianinstitute.org"
+     ],
+     "cf_median": 0.0083,
+     "cf_flag": false,
+     "eye_flag": false,
+     "sha256": [
+      "300ea98927234fe1ef6aad17321a667d791f24d057148fa6113dceab9db82286",
+      "c278529bef2a7e4bbb11d4e34b74c124ba9a674ecb4cc76b8a217310ae992d02"
+     ],
+     "dhash": "31686d4d6ccccc9a"
+    }
+   ],
+   "direction": null,
+   "pages": 3,
+   "pages_with_captures": 2,
+   "captures_read": 10,
+   "captures_with_face": 6,
+   "status": "ok"
+  },
+  "michael-harrison": {
+   "case": "bogus-bylines-2026",
+   "faces_seen": 0,
+   "distinct_headshots": 0,
+   "headshots": [],
+   "direction": null,
+   "pages": 1,
+   "pages_with_captures": 0,
+   "captures_read": 0,
+   "captures_with_face": 0,
+   "status": "ok"
+  },
+  "jenny-williams": {
+   "case": "bogus-bylines-2026",
+   "faces_seen": 0,
+   "distinct_headshots": 0,
+   "headshots": [],
+   "direction": null,
+   "pages": 2,
+   "pages_with_captures": 1,
+   "captures_read": 3,
+   "captures_with_face": 0,
+   "status": "ok"
+  },
+  "ervin-b-hoskins": {
+   "case": "bogus-bylines-2026",
+   "faces_seen": 0,
+   "distinct_headshots": 0,
+   "headshots": [],
+   "direction": null,
+   "pages": 4,
+   "pages_with_captures": 0,
+   "captures_read": 0,
+   "captures_with_face": 0,
+   "status": "ok"
+  },
+  "noah-lamington": {
+   "case": "bogus-bylines-2026",
+   "faces_seen": 0,
+   "distinct_headshots": 0,
+   "headshots": [],
+   "direction": null,
+   "pages": 2,
+   "pages_with_captures": 2,
+   "captures_read": 4,
+   "captures_with_face": 0,
+   "status": "ok"
+  },
+  "ericka-feusier": {
+   "case": "bogus-bylines-2026",
+   "faces_seen": 1,
+   "distinct_headshots": 1,
+   "headshots": [
+    {
+     "first_seen": "20251017183625",
+     "last_seen": "20251017183625",
+     "observations": 1,
+     "images": 1,
+     "hosts": [
+      "eurasiareview.com"
+     ],
+     "cf_median": 0.0,
+     "cf_flag": false,
+     "eye_flag": false,
+     "sha256": [
+      "5f57aa1f0c95240bc979f53d3048a6891a3e59f375ec35485b1ca8ebb5e011a6"
+     ],
+     "dhash": "70e8ccc4cccc8c8c"
+    }
+   ],
+   "direction": null,
+   "pages": 3,
+   "pages_with_captures": 2,
+   "captures_read": 4,
+   "captures_with_face": 1,
+   "status": "ok"
+  },
+  "sophia-gonzalez": {
+   "case": "bogus-bylines-2026",
+   "faces_seen": 0,
+   "distinct_headshots": 0,
+   "headshots": [],
+   "direction": null,
+   "pages": 4,
+   "pages_with_captures": 2,
+   "captures_read": 12,
+   "captures_with_face": 0,
+   "status": "ok"
+  }
+ },
+ "control_pre2019": {
+  "rule": "distinct pictures whose page and image captures both precede 20181201",
+  "n": 4,
+  "cf_flagged": 0,
+  "rate": 0.0,
+  "wilson95": [
+   0.0,
+   0.4899
+  ],
+  "cf_scores": [
+   0.0,
+   0.0,
+   0.0001,
+   0.0336
+  ]
+ },
+ "diffusion_era_flagged": {
+  "rule": "distinct pictures first seen on or after 20230101 that Community Forensics flags",
+  "n": 1,
+  "eye_flagged": 0,
+  "eye_share": 0.0
+ },
+ "cases": {
+  "press-gazette-finance-2026": "Press Gazette (Rob Waugh), 12 May 2026, 'Prolific finance journalists facing questions over identities' (summarised by Futurism, 13 May 2026): four freelance finance and crypto 'journalists' with more than 1,000 articles in outlets such as Forbes, Investing.com, HuffPost, CoinTelegraph, VentureBeat and TheStreet; none of the outlets could show they were real. Kuznetsov's profile picture was rated 100% AI-generated by Identifai while early byline pictures appear to show a different person; Jackson's X picture was rated AI-generated while earlier images were not; Aureliano's Investing.com picture scanned 0% AI and resembles a real chef; Liebkind's picture appears to be a free-use Flickr photo. A firm named in the story denied operating the profiles, so these personas are suspected, not proven, fakes.",
+  "bogus-bylines-2026": "OpenAI threat report, Oct 2026, and Marc Owen Jones (Dysinfluence, 9 Oct 2026, 'Operation Bogus Bylines'): seven fabricated journalist personas of a pro-Iran operation used stolen and AI-generated profile images; outlets per persona as listed by Jones.",
+  "daniel-robson-2026": "CBC News, 30 Sep 2026, and Canadaland, 7 Oct 2026: Canadian outlets removed work by 'Daniel Robson'; the Ottawa Citizen's editor-in-chief said his headshot, 'based on online analysis tools, appeared to be AI generated'."
+ },
+ "detector": "yunet-2023mar+commfor-model-384",
+ "wayback": {
+  "requests": 438,
+  "429s": 0,
+  "errors": 7
+ },
+ "minutes": 57.6
+}

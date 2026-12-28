@@ -1,0 +1,68 @@
+{
+ "protocol": "REVIEW-1.md",
+ "kit": "review_blind.py 0.6.1",
+ "reviewer": "claude-opus-5-5-agent-thread",
+ "detector_model": "commfor-model-384",
+ "seed": 20261215,
+ "items": 35,
+ "by_kind": {
+  "control_stylegan": {
+   "n": 12,
+   "gan": 12,
+   "real": 0,
+   "unsure": 0
+  },
+  "flag": {
+   "n": 11,
+   "gan": 0,
+   "real": 11,
+   "unsure": 0
+  },
+  "control_ffhq": {
+   "n": 12,
+   "gan": 0,
+   "real": 12,
+   "unsure": 0
+  }
+ },
+ "gate": {
+  "controls": 24,
+  "right": 24,
+  "needed": 18,
+  "passed": true
+ },
+ "detector": {
+  "control_stylegan": {
+   "n": 12,
+   "scored": 12,
+   "flagged": 12
+  },
+  "flag": {
+   "n": 11,
+   "scored": 11,
+   "flagged": 0
+  },
+  "control_ffhq": {
+   "n": 12,
+   "scored": 12,
+   "flagged": 0
+  }
+ },
+ "flags_reviewer_and_detector": {
+  "real_and_no_detector_flag": 11
+ },
+ "predictions": {
+  "R1": {
+   "verdict": "false",
+   "needed": "the reviewer gets fewer than 75% of the controls right"
+  },
+  "R2": {
+   "verdict": "true",
+   "needed": "detector flags >= 0.80 of StyleGAN controls and <= 0.10 of FFHQ controls"
+  },
+  "R3": {
+   "verdict": "true",
+   "needed": "detector flags at most 3 of the flagged headshots"
+  }
+ }
+}

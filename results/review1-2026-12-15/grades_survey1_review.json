@@ -1,0 +1,83 @@
+{
+ "protocol": "REVIEW-1.md",
+ "kit": "review_blind.py 0.6.1",
+ "reviewer": "claude-opus-5-5-agent-thread",
+ "detector_model": "commfor-model-384",
+ "seed": 20261215,
+ "grader": "grade_surveys12.py 0.5.1",
+ "review_applied": true,
+ "P5": {
+  "verdict": "true",
+  "test_a_unique": {
+   "k": 11,
+   "n": 1487,
+   "share": 0.007397444519166106,
+   "wilson95": [
+    0.0041,
+    0.0132
+   ],
+   "verdict": "true"
+  },
+  "reviewed_sites": {
+   "k": 0,
+   "n": 475,
+   "share": 0.0,
+   "wilson95": [
+    0.0,
+    0.008
+   ],
+   "verdict": "true"
+  },
+  "needed": "Test A < 0.02 of unique headshots; after review < 0.01 of sites"
+ },
+ "sensitivity": {
+  "P5_if_review_counted_whatever_the_gate": {
+   "verdict": "true",
+   "test_a_unique": {
+    "k": 11,
+    "n": 1487,
+    "share": 0.007397444519166106,
+    "wilson95": [
+     0.0041,
+     0.0132
+    ],
+    "verdict": "true"
+   },
+   "reviewed_sites": {
+    "k": 0,
+    "n": 475,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.008
+    ],
+    "verdict": "true"
+   },
+   "needed": "Test A < 0.02 of unique headshots; after review < 0.01 of sites"
+  },
+  "P5_if_detector_flag_counted_as_gan": {
+   "verdict": "true",
+   "test_a_unique": {
+    "k": 11,
+    "n": 1487,
+    "share": 0.007397444519166106,
+    "wilson95": [
+     0.0041,
+     0.0132
+    ],
+    "verdict": "true"
+   },
+   "reviewed_sites": {
+    "k": 0,
+    "n": 475,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.008
+    ],
+    "verdict": "true"
+   },
+   "needed": "Test A < 0.02 of unique headshots; after review < 0.01 of sites"
+  }
+ }
+}
