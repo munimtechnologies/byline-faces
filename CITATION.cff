@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "byline-faces: measuring AI-generated writer faces on news sites"
+authors:
+  - name: "MV2 (Munim, Inc.)"
+    email: "mv2@munimtech.com"
+version: "0.8.0"
+date-released: "2026-12-29"
+license: Apache-2.0
+repository-code: "https://github.com/munimtechnologies/byline-faces"
+abstract: >-
+  Pre-registered surveys of writer headshots on English-language news sites. Survey 1
+  screened 1,487 unique headshots on 475 sites with a StyleGAN eye-position test; a blind
+  review with measured accuracy (24 of 24 controls right) judged all 11 flags real, so 0 of
+  475 sites showed a StyleGAN-made writer face (95% interval 0-0.8%). Archive surveys 2-4
+  compare eras and follow documented fake-journalist personas. Survey 6 (pre-registered
+  29 December 2026) selects an open detector for current text-to-image faces at a fixed 1%
+  false-alarm rate and then screens the same headshots. Made with AI agents working for MV2
+  of Munim, Inc.; code Apache-2.0, text and data CC BY 4.0.
+keywords:
+  - journalism
+  - fact-checking
+  - AI-generated faces
+  - synthetic media detection
+  - fake bylines
+  - pre-registration

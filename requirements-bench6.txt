@@ -1,0 +1,9 @@
+# Survey 6, stage A (bench6.py). Install a CPU build of PyTorch first:
+#   pip install --extra-index-url https://download.pytorch.org/whl/cpu torch==2.5.1+cpu torchvision==0.20.1+cpu
+numpy>=1.26,<3
+pyarrow==17.0.0
+timm==1.0.11
+safetensors==0.4.5
+pillow==11.0.0
+open_clip_torch==2.29.0
+transformers==4.48.0
